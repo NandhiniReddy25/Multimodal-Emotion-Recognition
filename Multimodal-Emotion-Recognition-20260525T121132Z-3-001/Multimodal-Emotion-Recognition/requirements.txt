@@ -1,0 +1,9 @@
+
+tensorflow
+numpy
+matplotlib
+seaborn
+scikit-learn
+librosa
+pickle-mixin
+pandas
